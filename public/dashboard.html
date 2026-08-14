@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enquiries — Jay Jagannath Marine Eximss</title>
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/app.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- ═══ SIDEBAR ═══ -->
+  <aside class="side" id="side">
+    <div class="side-mark">
+      <img src="/assets/img/logo.png" alt="" width="38">
+      <b>Jay Jagannath<br>Marine Eximss</b>
+    </div>
+
+    <nav class="nav">
+      <p class="nav-label">Enquiries</p>
+
+      <a href="#all" class="on" data-status="">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M4 5h16M4 12h16M4 19h10"/>
+        </svg>
+        All enquiries
+      </a>
+      <a href="#new" data-status="new">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 3v18M3 12h18"/>
+        </svg>
+        New <span class="count" id="count-new" hidden>0</span>
+      </a>
+      <a href="#in_review" data-status="in_review">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+        </svg>
+        In review
+      </a>
+      <a href="#quoted" data-status="quoted">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 3h9l5 5v13H6z"/><path d="M15 3v5h5"/>
+        </svg>
+        Quoted
+      </a>
+      <a href="#won" data-status="won">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="m4 12 5 5L20 6"/>
+        </svg>
+        Won
+      </a>
+      <a href="#lost" data-status="lost">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M6 6l12 12M18 6 6 18"/>
+        </svg>
+        Lost
+      </a>
+      <div id="owner-nav" hidden>
+        <p class="nav-label" style="margin-top:14px">Account</p>
+        <a href="/settings" data-link>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M19.4 15a1.6 1.6 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.6 1.6 0 0 0-1.8-.3 1.6 1.6 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.6 1.6 0 0 0 9 19.4a1.6 1.6 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.6 1.6 0 0 0 .3-1.8 1.6 1.6 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.6 1.6 0 0 0 4.6 9a1.6 1.6 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.6 1.6 0 0 0 1.8.3H9a1.6 1.6 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.6 1.6 0 0 0 1 1.5 1.6 1.6 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.6 1.6 0 0 0-.3 1.8V9a1.6 1.6 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.6 1.6 0 0 0-1.5 1Z"/>
+          </svg>
+          Settings
+        </a>
+      </div>
+    </nav>
+
+    <div class="side-foot">Cuttack · Odisha · India</div>
+  </aside>
+
+  <!-- ═══ MAIN ═══ -->
+  <div class="main">
+    <header class="top">
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <h1 id="page-title">Enquiries</h1>
+      <div class="spacer"></div>
+
+      <div class="who">
+        <span class="avatar" id="avatar">—</span>
+        <span class="who-text"><b id="who-name">…</b><span id="who-email"></span></span>
+      </div>
+
+      <button class="icon-btn" id="logout" aria-label="Sign out" title="Sign out">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M15 17l5-5-5-5M20 12H9M11 3H5v18h6"/>
+        </svg>
+      </button>
+    </header>
+
+    <main class="page">
+
+      <!-- stat tiles -->
+      <section class="tiles" id="tiles" aria-label="Summary">
+        <div class="tile is-new"><span class="t-label">New</span><span class="t-value" id="s-new">–</span><span class="t-sub">awaiting first response</span></div>
+        <div class="tile is-review"><span class="t-label">In review</span><span class="t-value" id="s-review">–</span><span class="t-sub">being priced</span></div>
+        <div class="tile is-won"><span class="t-label">Won</span><span class="t-value" id="s-won">–</span><span class="t-sub">converted to order</span></div>
+        <div class="tile"><span class="t-label">Enquired volume</span><span class="t-value" id="s-volume">–</span><span class="t-sub">MT across all enquiries</span></div>
+      </section>
+
+      <!-- table -->
+      <section class="card">
+        <div class="card-head">
+          <h2 id="list-title">All enquiries</h2>
+          <div class="spacer"></div>
+
+          <div class="search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+            </svg>
+            <label class="sr-only" for="search">Search enquiries</label>
+            <input id="search" type="search" placeholder="Company, contact, country…" autocomplete="off">
+          </div>
+
+          <label class="sr-only" for="status-filter">Filter by status</label>
+          <select class="filter" id="status-filter">
+            <option value="">All statuses</option>
+            <option value="new">New</option>
+            <option value="in_review">In review</option>
+            <option value="quoted">Quoted</option>
+            <option value="won">Won</option>
+            <option value="lost">Lost</option>
+          </select>
+
+          <a class="btn-sm" id="export" href="/api/enquiries/export.csv">Export CSV</a>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Company / Contact</th>
+                <th>Product</th>
+                <th class="num">Qty (MT)</th>
+                <th>Destination</th>
+                <th>Status</th>
+                <th class="num">Received</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+          <div id="list-state"></div>
+        </div>
+
+        <div class="pager" id="pager" hidden>
+          <span id="pager-text"></span>
+          <span class="spacer"></span>
+          <button id="prev" type="button">Previous</button>
+          <button id="next" type="button">Next</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- ═══ DETAIL DRAWER ═══ -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="d-company" hidden>
+  <header class="drawer-head">
+    <div>
+      <p class="ref" id="d-ref">—</p>
+      <h2 id="d-company">—</h2>
+    </div>
+    <button class="icon-btn" id="drawer-close" aria-label="Close">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M6 6l12 12M18 6 6 18"/>
+      </svg>
+    </button>
+  </header>
+
+  <div class="drawer-body" id="drawer-body"></div>
+
+  <footer class="drawer-foot">
+    <label class="sr-only" for="d-status">Change status</label>
+    <select class="filter" id="d-status">
+      <option value="new">New</option>
+      <option value="in_review">In review</option>
+      <option value="quoted">Quoted</option>
+      <option value="won">Won</option>
+      <option value="lost">Lost</option>
+    </select>
+    <a class="btn-sm gold" id="d-reply" href="#">Reply by email</a>
+  </footer>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="/assets/js/dashboard.js"></script>
+</body>
+</html>

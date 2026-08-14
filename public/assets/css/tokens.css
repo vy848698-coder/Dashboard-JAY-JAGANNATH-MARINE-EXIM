@@ -1,0 +1,90 @@
+/* ═══════════════════════════════════════════════════
+   BRAND TOKENS — mirrored from the public website
+   (JAY JAGANNATH MARINE EXIM/assets/css/styles.css)
+   Keep these two files in step.
+   ═══════════════════════════════════════════════════ */
+:root{
+  --navy:#112A46;          /* base backgrounds & headers      */
+  --gold:#D4AF37;          /* key actions & main buttons      */
+  --teal:#0A6B74;          /* active accents & hover states   */
+  --white:#FFFFFF;         /* content backgrounds & spacing   */
+
+  --navy-2:#0C1F35;        /* deeper navy for strips          */
+  --navy-3:#1B3A5C;        /* navy hairlines on dark          */
+  --charcoal:#1E2A33;      /* body text on white              */
+  --charcoal-2:#4A5A66;    /* secondary text on white         */
+  --mist:#F4F7F9;          /* section tint on white           */
+  --line:#DCE4EA;          /* hairlines on white              */
+
+  --head:"Cinzel",Georgia,serif;
+  --body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;
+
+  --ease:cubic-bezier(.22,1,.36,1);
+
+  /* ── dashboard-only additions ── */
+  --gold-soft:#F3E4B4;
+  --teal-soft:#E3F0F1;
+  --ok:#1B7F5A;
+  --ok-soft:#E4F3EC;
+  --warn:#A9761B;
+  --warn-soft:#FBF0DC;
+  --danger:#B3261E;
+  --danger-soft:#FBE9E7;
+
+  --radius:10px;
+  --radius-sm:6px;
+  --shadow-1:0 1px 2px rgba(17,42,70,.06), 0 1px 3px rgba(17,42,70,.08);
+  --shadow-2:0 4px 12px rgba(17,42,70,.10), 0 2px 4px rgba(17,42,70,.06);
+  --shadow-3:0 18px 48px rgba(12,31,53,.22);
+
+  --sidebar-w:248px;
+  --topbar-h:64px;
+
+  --fs-xs:11px;
+  --fs-sm:13px;
+  --fs-md:14px;
+  --fs-lg:16px;
+
+  --sp-1:6px;
+  --sp-2:10px;
+  --sp-3:16px;
+  --sp-4:24px;
+  --sp-5:32px;
+  --sp-6:48px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+
+html{-webkit-text-size-adjust:100%}
+
+body{
+  margin:0;
+  font-family:var(--body);
+  font-size:var(--fs-md);
+  line-height:1.6;
+  color:var(--charcoal);
+  background:var(--mist);
+  -webkit-font-smoothing:antialiased;
+}
+
+h1,h2,h3,h4{font-family:var(--head);margin:0;color:var(--navy);font-weight:600;line-height:1.25}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline}
+
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+.kicker{
+  font-size:var(--fs-xs);font-weight:600;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--teal);
+}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}
+}

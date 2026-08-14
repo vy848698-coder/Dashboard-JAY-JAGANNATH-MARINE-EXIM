@@ -1,0 +1,21 @@
+{
+  "name": "jjme-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enquiry dashboard for Jay Jagannath Marine Exim",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/index.js",
+    "dev": "node --no-warnings=ExperimentalWarning --watch server/index.js",
+    "seed": "node --no-warnings=ExperimentalWarning server/seed.js",
+    "create-user": "node --no-warnings=ExperimentalWarning server/scripts/create-user.js",
+    "migrate-sqlite": "node --no-warnings=ExperimentalWarning server/scripts/migrate-sqlite.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mysql2": "^3.23.3"
+  }
+}
